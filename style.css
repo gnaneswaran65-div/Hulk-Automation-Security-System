@@ -1,0 +1,468 @@
+/* --- PREMIUM GLOW MATRIX 1000% EXACT CSS THEME CONFIGURATIONS --- */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --core-black: #000000;
+    --card-matte-bg: #07080a;
+    --neon-green: #2bff00;
+    --neon-border-glow: 0 0 12px rgba(43, 255, 0, 0.45);
+    --text-pure: #ffffff;
+    --text-gray-dim: #9da3b0;
+    --nav-backdrop: rgba(0, 0, 0, 0.92);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--core-black);
+    color: var(--text-pure);
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* --- HEADER STYLE CONFIGURATIONS --- */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: var(--nav-backdrop);
+    border-bottom: 1px solid rgba(43, 255, 0, 0.15);
+    backdrop-filter: blur(8px);
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+}
+
+/* ENHANCED LOGO SIZE CONFIGURATION */
+.logo-area img {
+    height: 95px; /* Perfect Big Size Display */
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo-area img:hover {
+    transform: scale(1.05);
+}
+
+nav a {
+    color: var(--text-pure);
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--neon-green);
+}
+
+.btn-quote {
+    background-color: var(--neon-green);
+    color: var(--core-black);
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    box-shadow: var(--neon-border-glow);
+    transition: transform 0.2s ease;
+}
+
+.btn-quote:hover {
+    transform: scale(1.03);
+}
+
+/* --- HERO SYSTEM LAYOUT --- */
+.hero-banner {
+    padding: 240px 0 140px 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, #000000 100%), 
+                url('WhatsApp\ Image\ 2026-07-05\ at\ 9.16.08\ PM.jpeg') no-repeat center center/cover;
+    position: relative;
+    border-bottom: 2px solid rgba(43, 255, 0, 0.2);
+}
+
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(43, 255, 0, 0.04);
+    pointer-events: none;
+}
+
+.hero-inner {
+    text-align: left;
+    max-width: 850px;
+}
+
+.sub-heading {
+    color: var(--neon-green);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hero-inner h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 42px;
+    line-height: 1.3;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 10px rgba(43, 255, 0, 0.2);
+}
+
+.btn-action {
+    background-color: var(--neon-green);
+    color: var(--core-black);
+    text-decoration: none;
+    padding: 14px 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* --- SERVICES SECTION WIREFRAMES --- */
+.services-wrapper {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    font-size: 32px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 35px;
+}
+
+.glow-card {
+    background-color: var(--card-matte-bg);
+    border: 2px solid var(--neon-green);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--neon-border-glow);
+    transition: box-shadow 0.3s ease;
+}
+
+.glow-card:hover {
+    box-shadow: 0 0 20px rgba(43, 255, 0, 0.7);
+}
+
+.card-head {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.card-icon {
+    font-size: 24px;
+    color: var(--neon-green);
+}
+
+.glow-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.glow-card p {
+    color: var(--text-gray-dim);
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    min-height: 42px;
+}
+
+.meta-preview {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.spec-list {
+    list-style: none;
+}
+
+.spec-list li {
+    font-size: 13px;
+    color: var(--text-pure);
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.spec-list li::before {
+    content: '•';
+    color: var(--neon-green);
+    position: absolute;
+    left: 0;
+    font-size: 16px;
+    top: -2px;
+}
+
+.img-frame {
+    width: 100%;
+    height: 90px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- DYNAMIC ACTION BUTTONS INSIDE GLOW CARDS --- */
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 25px;
+    border-top: 1px solid rgba(43, 255, 0, 0.15);
+    padding-top: 18px;
+}
+
+.btn-card-secondary {
+    flex: 1;
+    text-align: center;
+    background-color: transparent;
+    color: var(--text-pure);
+    border: 1px solid var(--text-gray-dim);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 0;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+}
+
+.btn-card-secondary:hover {
+    border-color: var(--neon-green);
+    color: var(--neon-green);
+    box-shadow: 0 0 8px rgba(43, 255, 0, 0.2);
+}
+
+.btn-card-primary {
+    flex: 1;
+    text-align: center;
+    background-color: var(--neon-green);
+    color: var(--core-black);
+    border: 1px solid var(--neon-green);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 0;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 8px rgba(43, 255, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+.btn-card-primary:hover {
+    background-color: transparent;
+    color: var(--neon-green);
+    box-shadow: var(--neon-border-glow);
+}
+
+/* --- WHY CHOOSE HULK AUTOMATION & PROFESSIONAL STATS --- */
+.pitch-wrapper {
+    padding: 90px 0;
+    background: linear-gradient(180deg, #000000 0%, #050608 100%);
+    border-top: 1px solid rgba(43, 255, 0, 0.1);
+}
+
+/* Professional Metrics Grid Layout */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    margin-bottom: 70px;
+    text-align: center;
+}
+
+.stat-box {
+    background-color: #0c0e12;
+    border: 1px solid rgba(43, 255, 0, 0.2);
+    border-radius: 10px;
+    padding: 35px 20px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-box::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 3px;
+    background: var(--neon-green);
+    opacity: 0.7;
+}
+
+.stat-box:hover {
+    border-color: var(--neon-green);
+    transform: translateY(-5px);
+    box-shadow: var(--neon-border-glow);
+}
+
+.stat-icon {
+    font-size: 32px;
+    color: var(--neon-green);
+    margin-bottom: 15px;
+}
+
+.stat-number {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--text-pure);
+    margin-bottom: 8px;
+}
+
+.stat-box p {
+    color: var(--text-gray-dim);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Feature Details Showcase Layout */
+.pitch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.pitch-card {
+    text-align: left;
+    background: #080a0d;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.03);
+}
+
+.pitch-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+.pitch-card h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.pitch-card p {
+    color: var(--text-gray-dim);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* --- FOOTER LAYOUT DISPLAY --- */
+footer {
+    border-top: 2px solid var(--neon-green);
+    padding: 70px 0 40px 0;
+    background-color: var(--core-black);
+}
+
+.footer-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.accent-title {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--neon-green);
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.contact-links {
+    list-style: none;
+}
+
+.contact-links li {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: var(--text-gray-dim);
+}
+
+.contact-links li i {
+    color: var(--neon-green);
+    margin-right: 12px;
+    width: 15px;
+}
+
+.social-ico {
+    color: var(--text-pure);
+    font-size: 20px;
+    margin-right: 15px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.social-ico:hover {
+    color: var(--neon-green);
+}
+
+.footer-brand-display {
+    text-align: right;
+}
+
+.giant-logo {
+    max-height: 180px;
+    filter: drop-shadow(0 0 15px rgba(43, 255, 0, 0.4));
+}
+
+/* --- RESPONSIVE LAYOUT OVERRIDES --- */
+@media(max-width: 768px) {
+    nav, .btn-quote { display: none; }
+    .hero-inner h1 { font-size: 28px; }
+    .footer-grid-layout { grid-template-columns: 1fr; text-align: center; }
+    .footer-brand-display { text-align: center; }
+    .card-actions { flex-direction: column; gap: 8px; }
+    .logo-area img { height: 75px; }
+}
